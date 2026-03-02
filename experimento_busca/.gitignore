@@ -1,0 +1,8 @@
+/target
+
+# Arquivos/pastas do Visual Studio e Copilot
+.vs/
+.vs/**
+
+# Banco de dados de solução do VS
+*.slnx.sqlite
